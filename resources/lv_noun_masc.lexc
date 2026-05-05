@@ -1,15 +1,15 @@
 Multichar_Symbols
-    +N
-    +Sg
-    +Pl
-    +Nom
-    +Gen
-    +Dat
-    +Acc
-    +Loc
+  +N
+  +Sg
+  +Pl
+  +Nom
+  +Gen
+  +Dat
+  +Acc
+  +Loc
 
 LEXICON Root						
-Noun ;
+Nouns ;
 
 LEXICON Nouns
   medniek N1dekl ;
